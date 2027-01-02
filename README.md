@@ -4,7 +4,7 @@
 
 听书时，大语言模型根据上下文判断哪些是旁白、哪些是人物对白、每句话由谁说，以及应该用什么语气。语音合成服务再用各个角色的声音读出相应的原文。软件可以自动选角，也允许你逐个试听、更换或设计角色声音。
 
-[下载 Android 体验版 8.4.9-beta.4（95.7 MiB）](https://github.com/wxyhren-svg/Saibo-Fujia/releases/download/v8.4.9-beta.4/Saibo-Fujia-v8.4.9-beta.4.apk) · [使用指南](GUIDE.md) · [版本历程](HISTORY.md) · [问题反馈](https://github.com/wxyhren-svg/Saibo-Fujia/issues)
+[下载 Android 体验版 8.4.9-beta.5（95.9 MiB）](https://github.com/wxyhren-svg/Saibo-Fujia/releases/download/v8.4.9-beta.5/Saibo-Fujia-v8.4.9-beta.5.apk) · [使用指南](GUIDE.md) · [版本历程](HISTORY.md) · [问题反馈](https://github.com/wxyhren-svg/Saibo-Fujia/issues)
 
 **使用前请了解**　导入和阅读本地书籍不需要密钥。使用在线多角色演绎，需要自行配置大模型和语音服务的 API Key。安装包不含服务额度，预读、试音、合成和对话等操作可能产生费用。
 
@@ -30,6 +30,12 @@
 同一段文字中可能既有人物对白，也有动作和神态描写。导演会结合前后文划分这些内容，尽量让人物说对白、旁白读叙述。你可以在「本书演绎要求」里写下对这本书的具体偏好，例如希望旁白语气平稳、人物对白自然、争执时不要过度提高音量。
 
 说话人判断和演绎效果受原文、模型及语音服务影响。多人连续对话、人物有多个称呼或原文没有明确指出说话人时，偶尔会出现错角。实时播放的连续性也取决于网络和合成速度。
+
+### 实时听书遇到慢回包或限流时
+
+使用小米 MiMo 时，只填一个 Key 就能听书。合成变慢或服务暂时限流时，应用会继续播放已准备好的音频，在后台尝试恢复当前片段。缓冲快用完、克隆声音仍不可用时，可能临时用声音设计或预置音色读这一段，听起来会有差别。角色原有的音色设置会保留。
+
+有两个独立账号的用户可以在「设置 → 模型与服务」配置备用 Key。请先确认服务和素材授权。启用后，同一段文字和参考样音可能发送给两个账号，两次合成均可能计费。详见[备用账号与自动接续](GUIDE.md#备用账号与自动接续)。
 
 ### 角色换声与音色设计
 
@@ -77,12 +83,12 @@
 
 | 项目 | 内容 |
 |---|---|
-| 文件 | Saibo-Fujia-v8.4.9-beta.4.apk |
-| 大小 | 100,347,818 字节 |
+| 文件 | Saibo-Fujia-v8.4.9-beta.5.apk |
+| 大小 | 100,511,658 字节 |
 | 包名 | com.longxia.voicecall.sharebeta |
-| 版本代码 | 39 |
-| SHA-256 | `9fc130d62da83acbfc20bce5e96d88b927eeb28051a88dbea559dbbfdf63f575` |
+| 版本代码 | 40 |
+| SHA-256 | `c2c92999f6f175647d822388047603f1665a4fced4274cdc405a9077f0f10851` |
 
-本项目保持闭源。请在 [发布页](https://github.com/wxyhren-svg/Saibo-Fujia/releases/tag/v8.4.9-beta.4) 下载 APK。GitHub 自动生成的 Source code 压缩包只包含公开说明文档。
+本项目保持闭源。请在 [发布页](https://github.com/wxyhren-svg/Saibo-Fujia/releases/tag/v8.4.9-beta.5) 下载 APK。GitHub 自动生成的 Source code 压缩包只包含公开说明文档。
 
 </details>
